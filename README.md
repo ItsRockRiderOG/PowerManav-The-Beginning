@@ -19,5 +19,18 @@
 - Adapting to randomized attacks
 - Increasing enemy difficulty
 ### This allows the gameplay to remain simple while still providing room for skill-based improvement.
+# How to Play
+- The game itself is easy to learn, you only need a mouse/cursor on your display
+- Open up the Demo link below, and click "Play".
+- The game might take a bit time to load, but you won't have to wait your whole life, so hurray!
+- Then you click "Start". You will see a difficulty screen. It does as follows: 
+1. "Awakening" = Beginner
+2. "Guardian" = Intermediate
+3. "Legend" = Hard (Can become insane if you are overconfident about it)
+- Then you have to decide the level for each difficulty, the higher you select, more tougher to deal with.
+- In the game itself, you have to navigate the PowerManav (player) by clicking in the direction you want it to go. The longer you click, more the speed player gains over time.
+- When you get hit by someone, you get destroyed. You can continue ahead by clicking "Restart" if you are not much ragebaited by now, else you can always return back to the "Main Menu".
+- If you win a level, there another boss waiting for you, just click "Next Level" to reach them. If you complete a difficulty, you directly hop in the next difficulty by clicking the same button.
+- And thats how you play the game! It doesn't have a pause menu, so you have to either complete a level or get defeated to go back and Quit. Enjoy!
 # Playable Demo Link
 https://play.unity.com/en/games/2cdcdd85-a87b-4efa-8e0e-f5ade9ade43f/powermanav-the-beginning
