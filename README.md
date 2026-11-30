@@ -10,8 +10,8 @@
 - Inspite of their same spawn location everytime, their size, speed and firing direction is randomized, with increasing these parameters for every next enemy.
 # Assets
 - All the game character assets used are open sourced from CraftPix and their links are uploaded below.
-https://craftpix.net/freebies/free-top-down-goblin-character-sprite/
-https://craftpix.net/freebies/free-top-down-boss-character-4-direction-pack/
+- https://craftpix.net/freebies/free-top-down-goblin-character-sprite/
+- https://craftpix.net/freebies/free-top-down-boss-character-4-direction-pack/
 - All the UI assets used are locally sourced from my uncle, who is a graphics designer himself.
 # Game Design Philosophy
 - The game is built around a simple principle: 'Easy to understand, difficult to master.'
