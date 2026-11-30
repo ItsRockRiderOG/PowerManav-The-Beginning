@@ -38,4 +38,4 @@
 - If you win a level, there another boss waiting for you, just click "Next Level" to reach them. If you complete a difficulty, you directly hop in the next difficulty by clicking the same button.
 - And thats how you play the game! It doesn't have a pause menu, so you have to either complete a level or get defeated to go back and Quit. Enjoy!
 # Playable Demo Link
-https://play.unity.com/en/games/2cdcdd85-a87b-4efa-8e0e-f5ade9ade43f/powermanav-the-beginning
+https://play.unity.com/en/games/647d21ca-6e4a-45a6-851d-6a264a4b5e0a/powermanav-the-beginning
