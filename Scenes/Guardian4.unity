@@ -659,6 +659,26 @@ PrefabInstance:
       propertyPath: uiDocument
       value: 
       objectReference: {fileID: 210181050}
+    - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
+      propertyPath: targetScore
+      value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
+      propertyPath: borderParent
+      value: 
+      objectReference: {fileID: 979776015}
+    - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
+      propertyPath: nextSceneName
+      value: Legend1
+      objectReference: {fileID: 0}
+    - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
+      propertyPath: targetWinText
+      value: Deafeated VishRaj!
+      objectReference: {fileID: 0}
+    - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
+      propertyPath: transitionAnim
+      value: 
+      objectReference: {fileID: 715767605}
     - target: {fileID: 1438763942840542134, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
       propertyPath: m_Name
       value: Player

@@ -1779,9 +1779,25 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1679855779}
     - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
+      propertyPath: targetScore
+      value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
+      propertyPath: borderParent
+      value: 
+      objectReference: {fileID: 979776015}
+    - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
+      propertyPath: nextSceneName
+      value: Guardian4
+      objectReference: {fileID: 0}
+    - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
       propertyPath: targetWinText
       value: Deafeated Balthazar!
       objectReference: {fileID: 0}
+    - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
+      propertyPath: transitionAnim
+      value: 
+      objectReference: {fileID: 1908073535}
     - target: {fileID: 246701998187011066, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
       propertyPath: m_Name
       value: Player
