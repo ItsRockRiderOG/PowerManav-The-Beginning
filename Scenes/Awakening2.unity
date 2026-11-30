@@ -210,22 +210,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1716793937}
     m_Modifications:
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: minSize
-      value: 0.35
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: maxspeed
-      value: 140
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: minspeed
-      value: 110
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 1815593818962034416, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.65
@@ -270,22 +254,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: BugManav Face - Copy_0 (4)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
---- !u!1001 &622623200
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1716793937}
-    m_Modifications:
-    - target: {fileID: 1417771468828831721, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: m_FlipX
-      value: 1
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: minspeed
+      value: 110
       objectReference: {fileID: 0}
     - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
       propertyPath: minSize
@@ -303,6 +278,19 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+--- !u!1001 &622623200
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1716793937}
+    m_Modifications:
     - target: {fileID: 1815593818962034416, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -9.23
@@ -346,6 +334,34 @@ PrefabInstance:
     - target: {fileID: 6026797610877357125, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_Name
       value: BugManav Face - Copy_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417771468828831721, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: m_FlipX
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: minSize
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -417,26 +433,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1716793937}
     m_Modifications:
-    - target: {fileID: 1417771468828831721, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: m_FlipX
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: minSize
-      value: 0.35
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: maxspeed
-      value: 140
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: minspeed
-      value: 110
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 1815593818962034416, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.6257286
@@ -481,19 +477,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: BugManav Face - Copy_0 (6)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
---- !u!1001 &828161031
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1716793937}
-    m_Modifications:
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417771468828831721, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: m_FlipX
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
       propertyPath: minSize
       value: 0.35
@@ -510,6 +505,19 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+--- !u!1001 &828161031
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1716793937}
+    m_Modifications:
     - target: {fileID: 1815593818962034416, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.3
@@ -553,6 +561,30 @@ PrefabInstance:
     - target: {fileID: 6026797610877357125, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_Name
       value: BugManav Face - Copy_0 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: minSize
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1214,22 +1246,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1716793937}
     m_Modifications:
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: minSize
-      value: 0.35
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: maxspeed
-      value: 140
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: minspeed
-      value: 110
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 1815593818962034416, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.36
@@ -1273,6 +1289,30 @@ PrefabInstance:
     - target: {fileID: 6026797610877357125, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_Name
       value: BugManav Face - Copy_0 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: minSize
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1431,22 +1471,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1716793937}
     m_Modifications:
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: minSize
-      value: 0.35
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: maxspeed
-      value: 140
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: minspeed
-      value: 110
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 1815593818962034416, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.89
@@ -1490,6 +1514,30 @@ PrefabInstance:
     - target: {fileID: 6026797610877357125, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_Name
       value: BugManav Face - Copy_0 (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: minSize
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1759,6 +1807,10 @@ PrefabInstance:
       propertyPath: uiDocument
       value: 
       objectReference: {fileID: 595289251}
+    - target: {fileID: 96129820990490168, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
+      propertyPath: targetWinText
+      value: Deafeated BugManav!
+      objectReference: {fileID: 0}
     - target: {fileID: 1438763942840542134, guid: 4a23e7582544db24d86212477a1ac01a, type: 3}
       propertyPath: m_Name
       value: Player
@@ -1825,6 +1877,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: BugManav Face - Copy_0
       objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1838,26 +1898,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1716793937}
     m_Modifications:
-    - target: {fileID: 1417771468828831721, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: m_FlipX
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: minSize
-      value: 0.35
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: maxspeed
-      value: 140
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: minspeed
-      value: 110
-      objectReference: {fileID: 0}
-    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 1815593818962034416, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.14
@@ -1901,6 +1941,34 @@ PrefabInstance:
     - target: {fileID: 6026797610877357125, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
       propertyPath: m_Name
       value: BugManav Face - Copy_0 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892246789827735856, guid: 1c77b041b9e0fb94195e2666296fac7b, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417771468828831721, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: m_FlipX
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: minSize
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: maxspeed
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: minspeed
+      value: 110
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694894850470426582, guid: d2e335a7a79af694b8acf1bd68c07ad9, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
